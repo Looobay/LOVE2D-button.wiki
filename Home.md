@@ -2,6 +2,8 @@
 
 Here you will find everything you need to properly use the *small* LOVE2D-Button library!
 
+* [Click on this to see all the library functions](https://github.com/Looobay/LOVE2D-button/wiki/Library-functions)
+
 ## LÖVE 2D
 LÖVE is an *awesome* framework you can use to make 2D games in Lua.
 
